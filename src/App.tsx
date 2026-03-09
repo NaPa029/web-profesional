@@ -440,28 +440,14 @@ export function App() {
           whileInView="show"
           viewport={{ once: true, amount: 0.2 }}
         >
-          <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-28">
-            <div className="max-w-4xl space-y-6">
-              <p className="text-sm font-medium uppercase tracking-[0.32em] text-amber-300/80">Siguiente paso</p>
-              <h2 className="text-3xl font-semibold tracking-tight text-stone-50 sm:text-4xl lg:text-5xl">
-                Si esta pagina convence, ya tienes una base seria para cualquier pyme.
-              </h2>
-              <p className="max-w-2xl text-base leading-8 text-stone-300 sm:text-lg">
-                Solo hace falta cambiar el relato, la identidad visual y las pruebas del negocio para convertirla en una
-                version final lista para presentar, vender o captar contactos.
-              </p>
-              <div className="flex flex-col gap-3 sm:flex-row">
-                <a
-                  href="mailto:hola@escaparate.demo"
-                  className="inline-flex items-center justify-center rounded-full bg-stone-100 px-6 py-3 text-sm font-semibold text-stone-950 transition hover:bg-white"
-                >
-                  hola@escaparate.demo
+          
+                  pcppdeveloper@gmail.com
                 </a>
                 <a
-                  href="tel:+34000000000"
+                  href="tel:+34640217533"
                   className="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-stone-100 transition hover:border-white/35 hover:bg-white/5"
                 >
-                  +34 000 000 000
+                  +34 640 217 533
                 </a>
               </div>
             </div>
